@@ -963,7 +963,7 @@
 
       <div class="modal-done" id="modal-done">
         <h4>감사합니다! 벽돌이 쌓였어요 🧱</h4>
-        <p id="done-desc">동역자님의 따뜻한 마음과 기도가 중앙아시아(K국)으로 향하는 소중한 벽돌이 되었습니다. 은행 앱에서 받는 분 통장 표시를 <strong>이름+김종인</strong>(예: 김사랑김종인)으로 하여 <strong>우리은행 1005-304-924432 아크크루</strong>로 송금해 주시면 됩니다.</p>
+        <p id="done-desc"><strong id="done-status" style="color: var(--brick);">신청이 정상적으로 접수되었어요!</strong><br>동역자님의 따뜻한 마음과 기도가 중앙아시아(K국)으로 향하는 소중한 벽돌이 되었습니다. 은행 앱에서 받는 분 통장 표시를 <strong>이름+김종인</strong>(예: 김사랑김종인)으로 하여 <strong>우리은행 1005-304-924432 아크크루</strong>로 송금해 주시면 됩니다.</p>
         <button class="modal-submit" id="done-close-btn" type="button">기도편지로 돌아가기</button>
       </div>
     </div>
@@ -975,6 +975,14 @@
       var BASE_BRICKS = 0;
       var WALL_SLOTS = 30;
       var STORAGE_KEY = 'k_prayer_bricks_v2';
+      var GOOGLE_FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdLum3ReI9hySw9uZvhtwoxb-BaaR5HrSXd7PITIyqpJk8BAA/formResponse';
+      var GOOGLE_FORM_ENTRY = {
+        name: 'entry.583410227',
+        depositor: 'entry.367101496',
+        amount: 'entry.1004863104',
+        reveal: 'entry.1699598504',
+        contact: 'entry.165364508'
+      };
       try { localStorage.removeItem('k_prayer_bricks_v1'); } catch (e) {}
 
       var wallEl = document.getElementById('bricks-wall');
@@ -995,6 +1003,8 @@
       var showNameCheck = document.getElementById('show-name-check');
       var reportCheck = document.getElementById('report-check');
       var contactExtra = document.getElementById('contact-extra');
+      var contactInput = document.getElementById('donor-contact');
+      var doneStatus = document.getElementById('done-status');
       var brickPreview = document.getElementById('brick-preview');
 
       function loadRecords() {
@@ -1109,7 +1119,36 @@
         var nm = (nameInput.value || '').trim() || '동역자';
         var amt = parseInt(amountInput.value, 10) || 10000;
         var bricks = Math.max(1, Math.round(amt / 10000));
+        var reveal = showNameCheck.checked ? '공개' : '익명';
         var pub = showNameCheck.checked ? nm : '익명';
+        var depositor = (depositorInput.value || '').trim() || (nm + '김종인');
+        var contact = (contactInput.value || '').trim();
+
+        if (doneStatus) {
+          doneStatus.textContent = '신청이 정상적으로 접수되었어요!';
+          doneStatus.style.color = 'var(--brick)';
+        }
+
+        // Google Form(후원 신청)으로도 전송
+        try {
+          var formData = new URLSearchParams();
+          formData.append(GOOGLE_FORM_ENTRY.name, nm);
+          formData.append(GOOGLE_FORM_ENTRY.depositor, depositor);
+          formData.append(GOOGLE_FORM_ENTRY.amount, String(amt));
+          formData.append(GOOGLE_FORM_ENTRY.reveal, reveal);
+          formData.append(GOOGLE_FORM_ENTRY.contact, contact);
+          fetch(GOOGLE_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData }).catch(function() {
+            if (doneStatus) {
+              doneStatus.textContent = '신청 내용을 서버로 보내지 못했어요. 잠시 후 다시 시도해 주세요.';
+              doneStatus.style.color = '#B55838';
+            }
+          });
+        } catch (err) {
+          if (doneStatus) {
+            doneStatus.textContent = '신청 내용을 서버로 보내지 못했어요. 잠시 후 다시 시도해 주세요.';
+            doneStatus.style.color = '#B55838';
+          }
+        }
 
         var records = loadRecords();
         records.push({
