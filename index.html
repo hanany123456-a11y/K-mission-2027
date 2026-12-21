@@ -953,7 +953,8 @@
       var TOTAL_GOAL = 160;
       var BASE_BRICKS = 0;
       var WALL_SLOTS = 30;
-      var STORAGE_KEY = 'k_prayer_bricks_v1';
+      var STORAGE_KEY = 'k_prayer_bricks_v2';
+      try { localStorage.removeItem('k_prayer_bricks_v1'); } catch (e) {}
 
       var wallEl = document.getElementById('bricks-wall');
       var countEl = document.getElementById('bricks-count-text');
