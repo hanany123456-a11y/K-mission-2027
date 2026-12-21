@@ -834,6 +834,29 @@
         </div>
       </div>
 
+      <div class="bricks-card" style="margin-bottom: 18px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 14px;">
+          <h3 style="font-family: Hahmlet, serif; font-size: 18px; font-weight: 700; color: #1E463B; margin: 0;">필요한 선교비</h3>
+          <span style="font-family: Hahmlet, serif; font-size: 26px; font-weight: 700; color: var(--brick); letter-spacing: -0.02em;">160만 원</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--ink-soft); margin-bottom: 10px;">
+          <span>티켓팅 비용 <span style="font-size: 13.5px; color: var(--ink-faint);">(왕복 항공권)</span></span>
+          <strong style="color: var(--ink); font-weight: 700;">90만 원</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--ink-soft); margin-bottom: 16px;">
+          <span>현지 사역비 <span style="font-size: 13.5px; color: var(--ink-faint);">(식비·숙박비 등)</span></span>
+          <strong style="color: var(--ink); font-weight: 700;">70만 원</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; margin-bottom: 8px;">
+          <span style="color: var(--ink-soft);">신청액 <strong id="budget-applied" style="color: #1E463B; font-weight: 700;">0원</strong></span>
+          <span style="color: var(--ink-faint);">남은 금액 <span id="budget-remaining">1,600,000원</span></span>
+        </div>
+        <div style="width: 100%; height: 10px; border-radius: 999px; background: var(--surface-alt); overflow: hidden;">
+          <div id="budget-bar-fill" style="width: 0%; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brick) 0%, var(--brick-dark) 100%); transition: width 0.35s ease;"></div>
+        </div>
+        <p style="margin: 10px 0 0; font-size: 12.5px; color: var(--ink-faint);">입금 확인 전 신청 금액도 포함돼요.</p>
+      </div>
+
       <div class="bricks-card">
         <div class="bricks-header">
           <h3 class="bricks-title">동역자의 벽돌</h3>
@@ -843,6 +866,7 @@
         <div class="partner-tags" id="partner-tags"></div>
         <p class="bricks-desc">많은 사람의 기도로 얻은 은사로 감사하게 하려 함이라 하신 말씀처럼, 동역자님께서 쌓아 주시는 벽돌 한 장 한 장(1장 1만 원)이 모여 중앙아시아(K국)으로 향하는 길을 세워 갑니다.</p>
         <button class="support-cta-btn" id="open-support-btn" type="button">🧱 후원하고 벽돌 쌓기</button>
+        <p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: var(--ink-faint); line-height: 1.5;">소식을 신청하시면 현지 기도제목과 사역 보고를 보내 드려요.</p>
       </div>
 
     </section>
@@ -969,13 +993,27 @@
       }
 
       function renderBricks() {
+        var BUDGET_GOAL = 1600000;
         var records = loadRecords();
         var totalBricks = BASE_BRICKS;
+        var totalAmount = BASE_BRICKS * 10000;
         records.forEach(function(r) {
           totalBricks += (r.bricks || 0);
+          totalAmount += (r.amount || ((r.bricks || 0) * 10000));
         });
 
         countEl.textContent = totalBricks + ' / ' + TOTAL_GOAL + '장';
+
+        var appliedEl = document.getElementById('budget-applied');
+        var remainEl = document.getElementById('budget-remaining');
+        var barFillEl = document.getElementById('budget-bar-fill');
+        if (appliedEl && remainEl && barFillEl) {
+          appliedEl.textContent = totalAmount.toLocaleString('ko-KR') + '원';
+          var remain = Math.max(0, BUDGET_GOAL - totalAmount);
+          remainEl.textContent = remain.toLocaleString('ko-KR') + '원';
+          var pct = Math.min(100, (totalAmount / BUDGET_GOAL) * 100);
+          barFillEl.style.width = (totalAmount > 0 && pct < 3 ? 3 : pct) + '%';
+        }
 
         var filledSlots = Math.min(WALL_SLOTS, Math.round((totalBricks / TOTAL_GOAL) * WALL_SLOTS));
         if (totalBricks > 0 && filledSlots === 0) filledSlots = 1;
