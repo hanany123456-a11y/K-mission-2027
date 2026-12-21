@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>K국 단기선교 기도편지 · 김종인</title>
+<meta name="description" content="2027.02.13 ~ 02.21 · 김종인 · 함께 기도하고 동역해 주세요">
+<meta property="og:type" content="website">
+<meta property="og:title" content="다시 부르신 그 땅을 향하여 · K국 단기선교 기도편지">
+<meta property="og:description" content="2027.02.13 ~ 02.21 · 김종인 · 함께 기도하고 동역해 주세요">
+<meta property="og:image" content="https://hanany123456-a11y.github.io/K-mission-2027/cover.jpg">
+<meta property="og:url" content="https://hanany123456-a11y.github.io/K-mission-2027/">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+  /*
+    Three distinct physical concepts considered:
+    1. Midnight Tian Shan sky & steppe tent: deep sapphire night sky, warm lantern gold, felt rug texture.
+    2. Airmail aerogramme: pale sky-blue folded paper, red-blue border stripes, postmark stamps.
+    3. Steppe dawn editorial booklet: warm cream linen paper (#FAF7F2), clear sky-blue (#1E6B9E) & terracotta brick (#B55838), generous reading margins.
+
+    Chosen: #3 — Steppe dawn editorial booklet.
+    A prayer letter is read slowly on a phone by ministry partners and shared via link.
+    Ground is warm sunlit paper (#FAF7F2; dark mode #13171D) with deep charcoal ink (#22252A),
+    clear sky-blue accents (#1E6B9E), and warm terracotta clay (#B55838) for partner bricks and modal CTA.
+  */
+  :root {
+    --bg: #FAF7F2;
+    --surface: #FFFFFF;
+    --surface-alt: #F3EDE2;
+    --ink: #22252A;
+    --ink-soft: #565C66;
+    --ink-faint: #848B96;
+    --sky: #1E6B9E;
+    --sky-soft: rgba(30, 107, 158, 0.10);
+    --gold: #B8842E;
+    --gold-soft: rgba(184, 132, 46, 0.12);
+    --brick: #B55838;
+    --brick-dark: #8F4026;
+    --brick-empty: rgba(181, 88, 56, 0.15);
+    --line: rgba(34, 37, 42, 0.10);
+    --shadow: 0 8px 30px rgba(34, 37, 42, 0.06);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #13171D;
+      --surface: #1B212A;
+      --surface-alt: #232A35;
+      --ink: #ECEFF4;
+      --ink-soft: #B4BCC8;
+      --ink-faint: #7E8796;
+      --sky: #6BB4E8;
+      --sky-soft: rgba(107, 180, 232, 0.14);
+      --gold: #E0B263;
+      --gold-soft: rgba(224, 178, 99, 0.14);
+      --brick: #D47555;
+      --brick-dark: #B55838;
+      --brick-empty: rgba(212, 117, 85, 0.18);
+      --line: rgba(236, 239, 244, 0.12);
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 28px 22px calc(56px + env(safe-area-inset-bottom));
+  }
+
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 16px 0 32px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hero-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--sky-soft);
+    color: var(--sky);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .bgm-btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-family: Pretendard, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    min-height: 36px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: 0 2px 8px rgba(34, 37, 42, 0.05);
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .bgm-btn.playing {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .hero h1 {
+    font-family: Hahmlet, serif;
+    font-size: clamp(28px, 6.5vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-sub {
+    font-family: Hahmlet, serif;
+    font-size: 16px;
+    color: var(--ink-soft);
+    margin: 0 auto 24px;
+    max-width: 460px;
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  .hero-art {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .hero-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-verse {
+    max-width: 560px;
+    margin: 20px auto 0;
+    padding: 18px 20px;
+    background: var(--surface-alt);
+    border-radius: 16px;
+    text-align: center;
+  }
+
+  .hero-verse-text {
+    font-family: Hahmlet, serif;
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--ink);
+    margin: 0 0 6px;
+    word-break: keep-all;
+  }
+
+  .hero-verse-ref {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    margin: 0;
+  }
+
+  /* Letter body */
+  .letter {
+    padding: 36px 0 28px;
+    font-family: Hahmlet, serif;
+    font-size: 16px;
+    line-height: 1.95;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .letter h2 {
+    font-family: Hahmlet, serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 22px;
+    color: var(--ink);
+  }
+
+  .letter p {
+    margin: 0 0 18px;
+    word-break: keep-all;
+  }
+
+  .letter blockquote {
+    margin: 28px 0;
+    padding: 18px 16px;
+    background: var(--surface-alt);
+    border-radius: 14px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.68;
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  .signoff {
+    margin-top: 32px;
+    text-align: right;
+    font-family: Hahmlet, serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--ink-soft);
+  }
+
+  /* Section titles */
+  .section {
+    padding: 34px 0 28px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section:last-of-type {
+    border-bottom: none;
+  }
+
+  .section-title {
+    font-family: Hahmlet, serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 18px;
+    letter-spacing: -0.01em;
+  }
+
+  /* Prayer topics */
+  .prayer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .prayer-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+
+  .prayer-num {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--sky);
+    background: var(--sky-soft);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+
+  .prayer-item h3 {
+    font-family: Hahmlet, serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    line-height: 1.45;
+  }
+
+  .prayer-item p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+
+  /* Schedule & Bricks */
+  .schedule-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+  }
+
+  .schedule-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 13.5px;
+    margin-bottom: 12px;
+  }
+
+  .schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .schedule-cell {
+    background: var(--surface-alt);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+
+  .schedule-cell-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    margin: 0 0 2px;
+  }
+
+  .schedule-cell-val {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .verse-box {
+    background: var(--surface-alt);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 18px 0;
+  }
+
+  .verse-text {
+    font-family: Hahmlet, serif;
+    font-size: 15.5px;
+    line-height: 1.75;
+    margin: 0 0 8px;
+    word-break: keep-all;
+  }
+
+  .verse-ref {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    margin: 0;
+  }
+
+  /* Bricks wall */
+  .bricks-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px 20px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+
+  .bricks-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .bricks-title {
+    font-family: Hahmlet, serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .bricks-count {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brick);
+  }
+
+  .bricks-wall {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 5px;
+    margin-bottom: 14px;
+  }
+
+  .brick-slot {
+    height: 12px;
+    border-radius: 3px;
+    background: var(--brick-empty);
+  }
+
+  .brick-slot.filled {
+    background: linear-gradient(180deg, var(--brick) 0%, var(--brick-dark) 100%);
+  }
+
+  .partner-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 14px;
+  }
+
+  .brick-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 14px;
+    border-radius: 7px;
+    background: linear-gradient(180deg, #C76846 0%, #9E472A 100%);
+    color: #FFF9F3;
+    font-size: 13.5px;
+    font-weight: 700;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.22), 0 2px 6px rgba(158, 71, 42, 0.25);
+    letter-spacing: -0.01em;
+  }
+
+  .bricks-desc {
+    margin: 0 0 18px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  .support-cta-btn {
+    appearance: none;
+    border: none;
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 20px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, var(--brick) 0%, var(--brick-dark) 100%);
+    color: #FFFFFF;
+    font-family: Pretendard, sans-serif;
+    font-size: 16.5px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(181, 88, 56, 0.28);
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+
+  .support-cta-btn:active {
+    transform: scale(0.985);
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(18, 22, 28, 0.58);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+    z-index: 100;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-sheet {
+    width: 100%;
+    max-width: 440px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: 22px;
+    padding: 22px 20px 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--line);
+  }
+
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .modal-title {
+    font-family: Hahmlet, serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .modal-close {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--ink-soft);
+    font-size: 24px;
+    line-height: 1;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .modal-account-box {
+    background: var(--surface-alt);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 18px;
+  }
+
+  .modal-account-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .modal-account-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .copy-hint {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--sky);
+    background: var(--sky-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .modal-account-num {
+    font-family: 'JetBrains Mono', Pretendard, monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 2px;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+
+  .modal-account-owner {
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin: 0 0 10px;
+  }
+
+  .modal-account-tip {
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .form-row-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .field-label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+
+  .text-input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: Pretendard, sans-serif;
+    font-size: 15px;
+    outline: none;
+  }
+
+  .text-input:focus {
+    border-color: var(--sky);
+  }
+
+  .amount-wrap {
+    position: relative;
+    margin-bottom: 14px;
+  }
+
+  .amount-wrap .text-input {
+    padding-right: 36px;
+    font-weight: 700;
+  }
+
+  .amount-unit {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--ink-soft);
+    pointer-events: none;
+  }
+
+  .check-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 44px;
+    margin-bottom: 8px;
+  }
+
+  .check-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .check-label input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--brick);
+    cursor: pointer;
+  }
+
+  .contact-extra {
+    display: none;
+    margin: 6px 0 12px;
+  }
+
+  .contact-extra.show {
+    display: block;
+  }
+
+  .modal-note {
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    margin: 12px 0 16px;
+    word-break: keep-all;
+  }
+
+  .modal-submit {
+    appearance: none;
+    border: none;
+    width: 100%;
+    min-height: 48px;
+    padding: 13px 18px;
+    border-radius: 13px;
+    background: linear-gradient(180deg, #1E463B 0%, #16362D 100%);
+    color: #FFFFFF;
+    font-family: Pretendard, sans-serif;
+    font-size: 15.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .modal-done {
+    display: none;
+    text-align: center;
+    padding: 18px 8px 8px;
+  }
+
+  .modal-done.show {
+    display: block;
+  }
+
+  .modal-done h4 {
+    font-family: Hahmlet, serif;
+    font-size: 20px;
+    margin: 0 0 10px;
+  }
+
+  .modal-done p {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    margin: 0 0 18px;
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="hero-top-bar">
+        <span class="hero-badge">2027 겨울 K국 단기선교 기도편지</span>
+        <button class="bgm-btn" id="bgm-btn" type="button">🎵 배경음악 듣기</button>
+      </div>
+      <audio id="bgm-audio" autoplay loop preload="auto" src="bgm.mp3"></audio>
+      <h1>다시 부르신 그 땅을 향하여</h1>
+      <p class="hero-sub">2025년 은혜가 가득했던 K국으로 주님의 부르심 가운데 2027년 다시 나아갑니다.</p>
+      <div class="hero-art">
+        <img src="cover.jpg" alt="K국 초원에서 환하게 웃고 있는 어르신과 아이들">
+      </div>
+      <div class="hero-verse">
+        <p class="hero-verse-text">“또 이 우리에 들지 아니한 다른 양들이 내게 있어 내가 인도하여야 할 터이니 그들도 내 음성을 듣고 한 무리가 되어 한 목자에게 있으리라”</p>
+        <p class="hero-verse-ref">요한복음 10장 16절</p>
+      </div>
+    </header>
+
+    <article class="letter">
+      <h2>사랑하는 동역자님께,</h2>
+
+      <p>안녕하세요! 아크크루 김종인입니다. 😊<br>2026년의 끝자락에서 그동안 <strong>기도와 사랑</strong>으로 함께 걸어와 주신 <strong>동역자님께</strong> 안부를 전합니다.</p>
+
+      <p>돌아보면 2025년, K국 영혼들과 함께 웃고 교제하며 <strong>복음</strong>을 전했던 시간들은 한국에 돌아온 뒤에도 제 마음속에 <strong>깊은 울림</strong>으로 남아 있었습니다.</p>
+
+      <p>그 땅에서 <strong>‘복음을 위해 선교사로 살아가겠다’</strong>고 선포하며 결단했던 그 고백이 지금의 저를 만들어 가고 있는 줄 믿습니다.</p>
+
+      <p>주님께서 저를 K국 가운데 다시 부르신 분명한 뜻과 그 마음을 나누길 원합니다.</p>
+
+      <p>K국은 실제로 2022년과 최근 2025년 9월에도 세계 여러 나라의 종교 지도자들이 모여 평화와 공존을 내세우며 <strong>‘종교대통합’을 선포하였던</strong> 땅입니다.<br>모든 종교가 결국 하나라는 혼합과 타협의 물결 속에서, 사람들은 참된 진리가 무엇인지 모른 채 살아가고 있습니다.</p>
+
+      <p>세상이 말하는 거짓된 하나 됨이 아니라, 위 말씀처럼 우리 밖의 다른 양들까지도 <strong>참 목자이신 예수님의 음성을 듣고 ‘한 무리가 되어 한 목자 아래’ 모이는 것</strong>이 하나님께서 원하시는 진짜 하나 됨입니다.</p>
+
+      <p>“<strong><span style="white-space: nowrap;">오직 예수 그리스도만이</span> 구원의 유일한 길</strong>”이라는 분명한 복음이 그 땅에 선포되어야 합니다.</p>
+
+      <blockquote>“종교대통합이라는 거짓된 하나 됨이 아닌,<br>한 목자이신 예수님 아래 모이기를 소망하며 나아갑니다.”</blockquote>
+
+      <p>이번 겨울, 저는<br><strong style="white-space: nowrap;">주님의 부르심 가운데 다시 나아갑니다.</strong><br>이번에도 주님께서 친히 길을 여시고, 복음을 듣지 못한 K국의 <span style="white-space: nowrap;">한 사람 한 사람</span>에게 예수 그리스도의 유일한 사랑과 진리를 흘려보내 주실 줄 믿습니다.</p>
+
+      <p>혼자서 가는 걸음이 아니라 <strong>동역자님의 기도로 함께 세워 가는 여정</strong>인 줄 믿습니다.<br>2월 13일부터 21일까지 이어질 K국 단기선교 가운데, 잠시 시간을 내어 아래 기도제목으로 함께 마음을 모아 주실 수 있으실까요?</p>
+
+      <div class="signoff">아크크루 김종인 드림</div>
+    </article>
+
+    <section class="section">
+      <h2 class="section-title">함께 기도해 주세요</h2>
+      <div class="prayer-list">
+        <div class="prayer-item">
+          <span class="prayer-num">기도제목 1</span>
+          <h3>종교대통합의 흐름을 넘어 오직 복음이 선포되도록</h3>
+          <p>주님, 여러 종교가 하나 되기를 외치는 종교대통합의 물결 속에서 진리가 흐려지지 않게 하시고, K국의 영혼들이 타협 없는 유일한 구원의 길, 오직 예수 그리스도를 만나게 해 주세요.</p>
+        </div>
+        <div class="prayer-item">
+          <span class="prayer-num">기도제목 2</span>
+          <h3>K국의 다음 세대와 만날 영혼들을 위해</h3>
+          <p>그 땅의 아이들과 청년들이 환경과 거짓 평화의 벽을 넘어 살아 계신 하나님을 만나고, 자신들의 언어로 주님을 찬양하는 믿음의 세대로 일어나게 해 주세요.</p>
+        </div>
+        <div class="prayer-item">
+          <span class="prayer-num">기도제목 3</span>
+          <h3>안전한 여정과 팀의 하나 됨을 위해</h3>
+          <p>2월 13일 출국부터 21일 귀국까지 모든 일정 가운데 영육의 강건함과 안전을 지켜 주시고, 함께 가는 팀원들과 주님 안에서 깊이 하나 되어 섬기게 해 주세요.</p>
+        </div>
+      </div>
+      <div class="verse-box" style="margin-top: 22px; margin-bottom: 0;">
+        <p class="verse-text">“너희도 우리를 위하여 간구함으로 도우라 이는 우리가 많은 사람의 기도로 얻은 은사로 말미암아 많은 사람이 우리를 위하여 감사하게 하려 함이라”</p>
+        <p class="verse-ref">고린도후서 1장 11절</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">선교 일정 및 후원 안내</h2>
+
+      <div class="schedule-card">
+        <div class="schedule-pill">✈️ 2027년 2월 13일(토) ~ 21일(일) · 8박 9일</div>
+        <div class="schedule-grid">
+          <div class="schedule-cell">
+            <p class="schedule-cell-label">출국</p>
+            <p class="schedule-cell-val">2월 13일 (토)</p>
+          </div>
+          <div class="schedule-cell">
+            <p class="schedule-cell-label">귀국</p>
+            <p class="schedule-cell-val">2월 21일 (일)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bricks-card">
+        <div class="bricks-header">
+          <h3 class="bricks-title">동역자의 벽돌</h3>
+          <span class="bricks-count" id="bricks-count-text">0 / 180장</span>
+        </div>
+        <div class="bricks-wall" id="bricks-wall" aria-hidden="true"></div>
+        <div class="partner-tags" id="partner-tags"></div>
+        <p class="bricks-desc">많은 사람의 기도로 얻은 은사로 감사하게 하려 함이라 하신 말씀처럼, 동역자님께서 쌓아 주시는 벽돌 한 장 한 장(1장 1만 원)이 모여 K국으로 향하는 길을 세워 갑니다.</p>
+        <button class="support-cta-btn" id="open-support-btn" type="button">🧱 후원하고 벽돌 쌓기</button>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- 후원하고 벽돌 쌓기 팝업 모달 -->
+  <div class="modal-backdrop" id="support-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modal-title">K국 선교 후원하기</h3>
+        <button class="modal-close" id="close-support-btn" type="button" aria-label="닫기">×</button>
+      </div>
+
+      <div id="modal-form-wrap">
+        <div class="modal-account-box">
+          <div class="modal-account-top">
+            <span class="modal-account-label">후원 계좌</span>
+            <span class="copy-hint">계좌번호 길게 눌러 복사</span>
+          </div>
+          <p class="modal-account-num">NH농협 302-3329-1328-51</p>
+          <p class="modal-account-owner">예금주 김종인</p>
+          <p class="modal-account-tip">
+            은행 앱에서 송금하실 때 <strong>보내시는 분 성함</strong>으로 입금해 주시면, 아래 적어 주신 내역과 맞추어 감사히 확인하겠습니다.
+          </p>
+        </div>
+
+        <form id="brick-form">
+          <div class="form-row-2">
+            <div>
+              <label class="field-label" for="donor-name">성함</label>
+              <input class="text-input" id="donor-name" type="text" placeholder="성함" required>
+            </div>
+            <div>
+              <label class="field-label" for="depositor-name">입금자명</label>
+              <input class="text-input" id="depositor-name" type="text" placeholder="입금자명">
+            </div>
+          </div>
+
+          <div>
+            <label class="field-label" for="donor-amount">송금 금액</label>
+            <div class="amount-wrap">
+              <input class="text-input" id="donor-amount" type="number" min="1000" step="1000" placeholder="10000" required>
+              <span class="amount-unit">원</span>
+            </div>
+          </div>
+
+          <div class="check-row">
+            <label class="check-label">
+              <input type="checkbox" id="show-name-check">
+              <span>벽돌에 내 이름 공개 (선택)</span>
+            </label>
+            <span class="brick-chip" id="brick-preview">익명</span>
+          </div>
+
+          <div class="check-row">
+            <label class="check-label">
+              <input type="checkbox" id="report-check">
+              <span>현지 기도제목과 사역 보고 받기 (선택)</span>
+            </label>
+          </div>
+
+          <div class="contact-extra" id="contact-extra">
+            <input class="text-input" id="donor-contact" type="text" placeholder="연락처 또는 카카오톡 ID">
+          </div>
+
+          <p class="modal-note">
+            성함·입금자명·금액은 입금 확인에 사용합니다. 신청 금액은 벽돌 수에 바로 합산되며, <strong>송금은 은행 앱에서 따로 해 주세요.</strong>
+          </p>
+
+          <button class="modal-submit" type="submit">후원 신청하고 벽돌 쌓기</button>
+        </form>
+      </div>
+
+      <div class="modal-done" id="modal-done">
+        <h4>감사합니다! 벽돌이 쌓였어요 🧱</h4>
+        <p id="done-desc">동역자님의 따뜻한 마음과 기도가 K국으로 향하는 소중한 벽돌이 되었습니다. 은행 앱에서 <strong>NH농협 302-3329-1328-51 (김종인)</strong>으로 송금해 주시면 됩니다.</p>
+        <button class="modal-submit" id="done-close-btn" type="button">기도편지로 돌아가기</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var TOTAL_GOAL = 180;
+      var WALL_SLOTS = 30;
+      var STORAGE_KEY = 'k_prayer_bricks_v1';
+
+      var wallEl = document.getElementById('bricks-wall');
+      var countEl = document.getElementById('bricks-count-text');
+      var tagsEl = document.getElementById('partner-tags');
+
+      var modal = document.getElementById('support-modal');
+      var openBtn = document.getElementById('open-support-btn');
+      var closeBtn = document.getElementById('close-support-btn');
+      var formWrap = document.getElementById('modal-form-wrap');
+      var doneWrap = document.getElementById('modal-done');
+      var doneCloseBtn = document.getElementById('done-close-btn');
+
+      var form = document.getElementById('brick-form');
+      var nameInput = document.getElementById('donor-name');
+      var depositorInput = document.getElementById('depositor-name');
+      var amountInput = document.getElementById('donor-amount');
+      var showNameCheck = document.getElementById('show-name-check');
+      var reportCheck = document.getElementById('report-check');
+      var contactExtra = document.getElementById('contact-extra');
+      var brickPreview = document.getElementById('brick-preview');
+
+      function loadRecords() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return [];
+          var parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function saveRecords(list) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function renderBricks() {
+        var records = loadRecords();
+        var totalBricks = 0;
+        records.forEach(function(r) {
+          totalBricks += (r.bricks || 0);
+        });
+
+        countEl.textContent = totalBricks + ' / ' + TOTAL_GOAL + '장';
+
+        var filledSlots = Math.min(WALL_SLOTS, Math.round((totalBricks / TOTAL_GOAL) * WALL_SLOTS));
+        if (totalBricks > 0 && filledSlots === 0) filledSlots = 1;
+
+        wallEl.innerHTML = '';
+        for (var i = 0; i < WALL_SLOTS; i++) {
+          var s = document.createElement('span');
+          s.className = 'brick-slot' + (i < filledSlots ? ' filled' : '');
+          wallEl.appendChild(s);
+        }
+
+        tagsEl.innerHTML = '';
+        records.slice(-12).reverse().forEach(function(r) {
+          var chip = document.createElement('span');
+          chip.className = 'brick-chip';
+          chip.textContent = r.publicName + ' · ' + r.bricks + '장';
+          tagsEl.appendChild(chip);
+        });
+      }
+
+      function updatePreview() {
+        var nm = (nameInput.value || '').trim();
+        if (showNameCheck.checked && nm) {
+          brickPreview.textContent = nm;
+        } else {
+          brickPreview.textContent = '익명';
+        }
+      }
+
+      nameInput.addEventListener('input', function() {
+        if (!depositorInput.dataset.touched) {
+          depositorInput.value = nameInput.value;
+        }
+        updatePreview();
+      });
+
+      depositorInput.addEventListener('input', function() {
+        depositorInput.dataset.touched = '1';
+      });
+
+      showNameCheck.addEventListener('change', updatePreview);
+
+      reportCheck.addEventListener('change', function() {
+        if (reportCheck.checked) {
+          contactExtra.classList.add('show');
+        } else {
+          contactExtra.classList.remove('show');
+        }
+      });
+
+      function openModal() {
+        formWrap.style.display = 'block';
+        doneWrap.classList.remove('show');
+        modal.classList.add('open');
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+      }
+
+      openBtn.addEventListener('click', openModal);
+      closeBtn.addEventListener('click', closeModal);
+      doneCloseBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeModal();
+      });
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var nm = (nameInput.value || '').trim() || '동역자';
+        var amt = parseInt(amountInput.value, 10) || 10000;
+        var bricks = Math.max(1, Math.round(amt / 10000));
+        var pub = showNameCheck.checked ? nm : '익명';
+
+        var records = loadRecords();
+        records.push({
+          publicName: pub,
+          bricks: bricks,
+          amount: amt
+        });
+        saveRecords(records);
+        renderBricks();
+
+        formWrap.style.display = 'none';
+        doneWrap.classList.add('show');
+        form.reset();
+        delete depositorInput.dataset.touched;
+        contactExtra.classList.remove('show');
+        updatePreview();
+      });
+
+      renderBricks();
+      updatePreview();
+
+      var bgmBtn = document.getElementById('bgm-btn');
+      var bgmAudio = document.getElementById('bgm-audio');
+      var userPaused = false;
+
+      function setPlayingUI(isPlaying) {
+        if (!bgmBtn) return;
+        if (isPlaying) {
+          bgmBtn.textContent = '⏸ 배경음악 일시정지';
+          bgmBtn.classList.add('playing');
+        } else {
+          bgmBtn.textContent = '🎵 배경음악 듣기';
+          bgmBtn.classList.remove('playing');
+        }
+      }
+
+      function tryAutoPlay() {
+        if (!bgmAudio || userPaused) return;
+        var p = bgmAudio.play();
+        if (p && typeof p.then === 'function') {
+          p.then(function() {
+            setPlayingUI(true);
+          }).catch(function() {
+            setPlayingUI(false);
+          });
+        }
+      }
+
+      if (bgmBtn && bgmAudio) {
+        tryAutoPlay();
+
+        function unlockOnce() {
+          if (bgmAudio.paused && !userPaused) {
+            tryAutoPlay();
+          }
+        }
+        document.addEventListener('touchstart', unlockOnce, { once: true, passive: true });
+        document.addEventListener('click', unlockOnce, { once: true });
+
+        bgmBtn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          if (bgmAudio.paused) {
+            userPaused = false;
+            bgmAudio.play().then(function() {
+              setPlayingUI(true);
+            }).catch(function() {});
+          } else {
+            userPaused = true;
+            bgmAudio.pause();
+            setPlayingUI(false);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
