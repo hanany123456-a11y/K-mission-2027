@@ -974,7 +974,7 @@
       var TOTAL_GOAL = 160;
       var BASE_BRICKS = 0;
       var WALL_SLOTS = 30;
-      var STORAGE_KEY = 'k_prayer_bricks_v2';
+      var STORAGE_KEY = 'k_prayer_bricks_v3';
       var GOOGLE_FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdLum3ReI9hySw9uZvhtwoxb-BaaR5HrSXd7PITIyqpJk8BAA/formResponse';
       var GOOGLE_FORM_ENTRY = {
         name: 'entry.583410227',
@@ -983,7 +983,7 @@
         reveal: 'entry.1699598504',
         contact: 'entry.165364508'
       };
-      try { localStorage.removeItem('k_prayer_bricks_v1'); } catch (e) {}
+      try { localStorage.removeItem('k_prayer_bricks_v1'); localStorage.removeItem('k_prayer_bricks_v2'); } catch (e) {}
 
       var wallEl = document.getElementById('bricks-wall');
       var countEl = document.getElementById('bricks-count-text');
