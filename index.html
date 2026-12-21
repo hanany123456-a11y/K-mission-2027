@@ -79,7 +79,7 @@
   }
 
   .wrap {
-    max-width: 680px;
+    max-width: 520px;
     margin: 0 auto;
     padding: 28px 22px calc(56px + env(safe-area-inset-bottom));
   }
@@ -218,11 +218,15 @@
   .letter p {
     margin: 0 0 18px;
     word-break: keep-all;
+    text-wrap: pretty;
   }
 
   .letter strong {
     font-weight: 800;
     color: var(--ink);
+    background: linear-gradient(transparent 62%, rgba(200, 150, 62, 0.25) 62%);
+    padding: 0 2px;
+    border-radius: 3px;
   }
 
   .letter blockquote {
