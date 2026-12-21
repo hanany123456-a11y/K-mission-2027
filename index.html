@@ -887,9 +887,10 @@
             <span class="copy-hint">계좌번호 길게 눌러 복사</span>
           </div>
           <p class="modal-account-num">우리은행 1005-304-924432</p>
-          <p class="modal-account-owner">예금주 아크크루 (입금자명에 후원자명 기재)</p>
-          <p class="modal-account-tip">
-            은행 앱에서 송금하실 때 <strong>보내시는 분 성함</strong>으로 입금해 주시면, 아래 적어 주신 내역과 맞추어 감사히 확인하겠습니다.
+          <p class="modal-account-owner">예금주 아크크루</p>
+          <p class="modal-account-tip" style="border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; font-size: 14px; line-height: 1.65;">
+            은행 앱에서 ‘받는 분 통장 표시’를 <strong style="color: #1E463B;">김사랑김종인</strong>처럼 입력해 주세요.<br>
+            <strong style="color: var(--brick);">이름 뒤에 김종인을 꼭 붙여야</strong> 제게 후원금이 전달됩니다.
           </p>
         </div>
 
@@ -901,7 +902,7 @@
             </div>
             <div>
               <label class="field-label" for="depositor-name">입금자명</label>
-              <input class="text-input" id="depositor-name" type="text" placeholder="입금자명">
+              <input class="text-input" id="depositor-name" type="text" placeholder="김사랑김종인">
             </div>
           </div>
 
@@ -942,7 +943,7 @@
 
       <div class="modal-done" id="modal-done">
         <h4>감사합니다! 벽돌이 쌓였어요 🧱</h4>
-        <p id="done-desc">동역자님의 따뜻한 마음과 기도가 중앙아시아(K국)으로 향하는 소중한 벽돌이 되었습니다. 은행 앱에서 <strong>우리은행 1005-304-924432 아크크루</strong>(입금자명에 후원자명 기재)로 송금해 주시면 됩니다.</p>
+        <p id="done-desc">동역자님의 따뜻한 마음과 기도가 중앙아시아(K국)으로 향하는 소중한 벽돌이 되었습니다. 은행 앱에서 받는 분 통장 표시를 <strong>이름+김종인</strong>(예: 김사랑김종인)으로 하여 <strong>우리은행 1005-304-924432 아크크루</strong>로 송금해 주시면 됩니다.</p>
         <button class="modal-submit" id="done-close-btn" type="button">기도편지로 돌아가기</button>
       </div>
     </div>
@@ -1046,7 +1047,8 @@
 
       nameInput.addEventListener('input', function() {
         if (!depositorInput.dataset.touched) {
-          depositorInput.value = nameInput.value;
+          var v = nameInput.value.trim();
+          depositorInput.value = v ? (v + '김종인') : '';
         }
         updatePreview();
       });
