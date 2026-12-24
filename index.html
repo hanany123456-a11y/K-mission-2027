@@ -852,8 +852,8 @@
           <strong style="color: var(--ink); font-weight: 700;">70만 원</strong>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; margin-bottom: 8px;">
-          <span style="color: var(--ink-soft);">신청액 <strong id="budget-applied" style="color: #1E463B; font-weight: 700;">0원</strong></span>
-          <span style="color: var(--ink-faint);">남은 금액 <span id="budget-remaining">1,600,000원</span></span>
+          <span style="color: var(--ink-soft);">신청액 <strong id="budget-applied" style="color: #1E463B; font-weight: 700;">510,000원</strong></span>
+          <span style="color: var(--ink-faint);">남은 금액 <span id="budget-remaining">1,090,000원</span></span>
         </div>
         <div style="width: 100%; height: 10px; border-radius: 999px; background: var(--surface-alt); overflow: hidden;">
           <div id="budget-bar-fill" style="width: 0%; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--brick) 0%, var(--brick-dark) 100%); transition: width 0.35s ease;"></div>
@@ -870,7 +870,7 @@
       <div class="bricks-card">
         <div class="bricks-header">
           <h3 class="bricks-title">동역자의 벽돌</h3>
-          <span class="bricks-count" id="bricks-count-text">0 / 160장</span>
+          <span class="bricks-count" id="bricks-count-text">51 / 160장</span>
         </div>
         <div class="bricks-wall" id="bricks-wall" aria-hidden="true"></div>
         <div class="partner-tags" id="partner-tags"></div>
@@ -979,10 +979,11 @@
         { publicName: '익명', bricks: 20, amount: 200000 },
         { publicName: '익명', bricks: 20, amount: 200000 },
         { publicName: '익명', bricks: 1, amount: 10000 },
+        { publicName: '익명', bricks: 5, amount: 50000 },
         { publicName: '익명', bricks: 5, amount: 50000 }
       ];
       var WALL_SLOTS = 30;
-      var STORAGE_KEY = 'k_prayer_bricks_v6';
+      var STORAGE_KEY = 'k_prayer_bricks_v7';
       var GOOGLE_FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdLum3ReI9hySw9uZvhtwoxb-BaaR5HrSXd7PITIyqpJk8BAA/formResponse';
       var GOOGLE_FORM_ENTRY = {
         name: 'entry.583410227',
@@ -991,7 +992,7 @@
         reveal: 'entry.1699598504',
         contact: 'entry.165364508'
       };
-      try { localStorage.removeItem('k_prayer_bricks_v1'); localStorage.removeItem('k_prayer_bricks_v2'); localStorage.removeItem('k_prayer_bricks_v3'); localStorage.removeItem('k_prayer_bricks_v4'); localStorage.removeItem('k_prayer_bricks_v5'); } catch (e) {}
+      try { localStorage.removeItem('k_prayer_bricks_v1'); localStorage.removeItem('k_prayer_bricks_v2'); localStorage.removeItem('k_prayer_bricks_v3'); localStorage.removeItem('k_prayer_bricks_v4'); localStorage.removeItem('k_prayer_bricks_v5'); localStorage.removeItem('k_prayer_bricks_v6'); } catch (e) {}
 
       var wallEl = document.getElementById('bricks-wall');
       var countEl = document.getElementById('bricks-count-text');
