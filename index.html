@@ -976,12 +976,13 @@
       var TOTAL_GOAL = 160;
       var BASE_BRICKS = 0;
       var BASE_RECORDS = [
-        { publicName: '익명', bricks: 40, amount: 400000 },
+        { publicName: '익명', bricks: 20, amount: 200000 },
+        { publicName: '익명', bricks: 20, amount: 200000 },
         { publicName: '익명', bricks: 1, amount: 10000 },
         { publicName: '익명', bricks: 5, amount: 50000 }
       ];
       var WALL_SLOTS = 30;
-      var STORAGE_KEY = 'k_prayer_bricks_v5';
+      var STORAGE_KEY = 'k_prayer_bricks_v6';
       var GOOGLE_FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdLum3ReI9hySw9uZvhtwoxb-BaaR5HrSXd7PITIyqpJk8BAA/formResponse';
       var GOOGLE_FORM_ENTRY = {
         name: 'entry.583410227',
@@ -990,7 +991,7 @@
         reveal: 'entry.1699598504',
         contact: 'entry.165364508'
       };
-      try { localStorage.removeItem('k_prayer_bricks_v1'); localStorage.removeItem('k_prayer_bricks_v2'); localStorage.removeItem('k_prayer_bricks_v3'); localStorage.removeItem('k_prayer_bricks_v4'); } catch (e) {}
+      try { localStorage.removeItem('k_prayer_bricks_v1'); localStorage.removeItem('k_prayer_bricks_v2'); localStorage.removeItem('k_prayer_bricks_v3'); localStorage.removeItem('k_prayer_bricks_v4'); localStorage.removeItem('k_prayer_bricks_v5'); } catch (e) {}
 
       var wallEl = document.getElementById('bricks-wall');
       var countEl = document.getElementById('bricks-count-text');
